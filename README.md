@@ -1,2 +1,2 @@
 Meu primeiro projeto 
-teste de commit
+Este e meu primeiro projeto/contato com o git 
